@@ -1,9 +1,9 @@
-# Floyd Addons
+# Aerolith Addons
 
-[.gg/floyd](https://discord.gg/floyd)
+[.gg/aerolith](https://discord.gg/aerolith)
 
 A Fabric client mod for **26.1.2, 26.2, and 26.3**: a module suite with a ClickGUI, HUD, ESP, and
-PvP utilities. Mod id `floydaddons`, package root `gg.floyd`.
+PvP utilities. Mod id `aerolithaddons`, package root `gg.aerolith`.
 
 The module registry, settings, config persistence, event bus, render batching,
 and ClickGUI are built on a Fabric scaffold originally derived from
@@ -12,21 +12,21 @@ attribution). Behavior runs against official Mojang mappings.
 
 ## Source layout
 
-- `src/main/kotlin/gg/floyd` — mod entry, module registry, settings, ClickGUI, features.
-- `src/main/java/gg/floyd/mixin` — Mojang-mapped behavior mixins and accessors.
-- `src/main/resources` — Fabric metadata (`fabric.mod.json`, `floydaddons.mixins.json`) and assets under `assets/floydaddons`.
+- `src/main/kotlin/gg/aerolith` — mod entry, module registry, settings, ClickGUI, features.
+- `src/main/java/gg/aerolith/mixin` — Mojang-mapped behavior mixins and accessors.
+- `src/main/resources` — Fabric metadata (`fabric.mod.json`, `aerolithaddons.mixins.json`) and assets under `assets/aerolithaddons`.
 
 ## Module categories
 
 `Render`, `Hiders`, `Player`, `Camera`, `Cosmetic`, `PvP`, `QOL`, `Misc`.
 
-- **Render** — `FloydRender`, `FloydXray`, `FloydAnimations`, `FloydHud`, `FloydMobEsp`, `FloydBlockSearch`
-- **Hiders** — `FloydHiders`
-- **Player** — `FloydNickHider`, `FloydPlayerSize`
-- **Camera** — `FloydCamera`
-- **Cosmetic** — `FloydSkin`, `FloydCape`, `FloydConeHat`
-- **PvP** — `FloydAutoTotem`, `FloydPlayerEsp`
-- **Misc** — `FloydDiscordPresence`, `FloydLocalControl`, `FloydCompatibility`
+- **Render** — `AerolithRender`, `AerolithXray`, `AerolithAnimations`, `AerolithHud`, `AerolithMobEsp`, `AerolithBlockSearch`
+- **Hiders** — `AerolithHiders`
+- **Player** — `AerolithNickHider`, `AerolithPlayerSize`
+- **Camera** — `AerolithCamera`
+- **Cosmetic** — `AerolithSkin`, `AerolithCape`, `AerolithConeHat`
+- **PvP** — `AerolithAutoTotem`, `AerolithPlayerEsp`
+- **Misc** — `AerolithDiscordPresence`, `AerolithLocalControl`, `AerolithCompatibility`
 
 ## Build
 
